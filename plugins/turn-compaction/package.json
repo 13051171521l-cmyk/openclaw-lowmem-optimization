@@ -1,0 +1,15 @@
+{
+  "name": "turn-compaction",
+  "version": "1.0.0",
+  "description": "Trigger OpenClaw compaction based on conversation turns (OR with token threshold)",
+  "main": "index.js",
+  "author": "yxcj",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "compaction",
+    "memory",
+    "optimization"
+  ]
+}

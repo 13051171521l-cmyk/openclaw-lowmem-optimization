@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "defaults": {
+      "contextPruning": {
+        "mode": "cache-ttl",
+        "ttl": "5m",
+        "keepLastAssistants": 2
+      },
+      "compaction": {
+        "mode": "default",
+        "maxHistoryShare": 0.25,
+        "targetTokens": 40000,
+        "memoryFlush": {
+          "enabled": true,
+          "softThresholdTokens": 30000
+        }
+      }
+    }
+  },
+  "plugins": {
+    "load": {
+      "paths": [
+        "/root/.openclaw/node_modules/@memtensor/memos-cloud-openclaw-plugin",
+        "/root/.openclaw/extensions/turn-compaction"
+      ]
+    },
+    "entries": {
+      "memos-cloud-openclaw-plugin": {
+        "enabled": true
+      },
+      "turn-compaction": {
+        "enabled": true
+      }
+    }
+  }
+}
